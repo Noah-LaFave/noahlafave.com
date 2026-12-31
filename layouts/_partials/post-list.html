@@ -1,0 +1,9 @@
+<ul class="post-list">
+  {{- range . }}
+  <li>
+    <a class="post-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+    <p class="post-meta">{{ .Date | time.Format site.Params.dateFormat }}</p>
+    <p class="post-excerpt">{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 160 }}{{ end }}</p>
+  </li>
+  {{- end }}
+</ul>

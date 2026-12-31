@@ -1,0 +1,22 @@
+baseURL = 'https://example.org/'
+title = 'noahlafave.com'
+
+
+[params]
+  description = 'Notes and posts.'
+  tagline = "Notes on things I'm building and learning."
+  dateFormat = '2006.01.02'
+
+[menus]
+  [[menus.main]]
+    name = 'home'
+    pageRef = '/'
+    weight = 10
+  [[menus.main]]
+    name = 'blog'
+    pageRef = '/blog'
+    weight = 20
+  [[menus.main]]
+    name = 'about'
+    pageRef = '/about'
+    weight = 20

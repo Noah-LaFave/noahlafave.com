@@ -1,0 +1,12 @@
+{{ define "main" }}
+  {{- if eq .Section "posts" }}
+  <a class="back-link" href="{{ site.Home.RelPermalink }}">&larr; Back to all posts</a>
+  {{- end }}
+  <article class="post">
+    <h1>{{ .Title }}</h1>
+    {{- if eq .Section "posts" }}
+    <p class="post-meta">{{ .Date | time.Format site.Params.dateFormat }}</p>
+    {{- end }}
+    {{ .Content }}
+  </article>
+{{ end }}

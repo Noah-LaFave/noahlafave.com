@@ -1,0 +1,10 @@
+/public/
+/resources/_gen/
+.hugo_build.lock
+
+# Local-only files, not part of the site
+CLAUDE.md
+CONTEXT.md
+.claude/
+docs/
+notes.md
