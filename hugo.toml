@@ -4,7 +4,7 @@ title = 'noahlafave.com'
 
 [params]
   description = 'Notes and posts.'
-  tagline = "unlock the swag, the swag unlock. unlock the swag, the swag unlock. unlock the swag, unlock"
+  tagline = "unlock the swag, the swag unlock."
   dateFormat = '2006.01.02'
 
 [menus]
