@@ -1,3 +1,4 @@
 {{ define "main" }}
+  <img class="home-image" src="{{ "noahlafavecomcat.jpg" | relURL }}" alt="An orange cat typing on a laptop showing noahlafave.com" width="1071" height="1071" />
   {{ partial "post-list.html" (where site.RegularPages "Section" "posts") }}
 {{ end }}

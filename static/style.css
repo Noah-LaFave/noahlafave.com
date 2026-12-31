@@ -75,6 +75,15 @@ main {
   min-height: 50vh;
 }
 
+.home-image {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  margin: 0 auto 2.5rem;
+  border-radius: 8px;
+}
+
 .post-list {
   list-style: none;
   margin: 0;
